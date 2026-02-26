@@ -1,0 +1,711 @@
+/* =============================================
+   CyberSuraksha Nepal - Digital Rights Page Styles
+   ============================================= */
+
+/* Rights Hero Section */
+.rights-hero {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, #152a4a 100%);
+  padding: 7rem 0 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.rights-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(
+      circle at 20% 50%,
+      rgba(214, 40, 40, 0.1) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(214, 40, 40, 0.1) 0%,
+      transparent 50%
+    );
+  pointer-events: none;
+}
+
+.rights-hero-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.rights-hero-text h1 {
+  color: var(--white);
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.btn-large {
+  padding: 1.25rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+.btn-large i {
+  margin-right: 0.5rem;
+}
+
+.rights-hero-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-shield {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero-shield i {
+  font-size: 10rem;
+  color: var(--primary-red);
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+}
+
+.nepal-accent {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  font-size: 3rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Digital Rights Section */
+.digital-rights-section {
+  padding: 6rem 0;
+  background-color: var(--light-bg);
+}
+
+.rights-intro {
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+.rights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.right-card {
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  border: 2px solid transparent;
+  text-align: center;
+}
+
+.right-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-red);
+}
+
+.right-icon {
+  font-size: 3.5rem;
+  color: var(--primary-navy);
+  margin-bottom: 1.5rem;
+}
+
+.right-icon i {
+  display: block;
+}
+
+.right-card h3 {
+  color: var(--primary-navy);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.right-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-gray);
+}
+
+/* Violation Section */
+.violation-section {
+  padding: 6rem 0;
+  background-color: var(--white);
+}
+
+.violation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.violation-card {
+  background: var(--white);
+  border: 2px solid var(--border-light);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.violation-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-red);
+}
+
+.violation-header {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, #1a2e4a 100%);
+  padding: 2rem;
+  color: var(--white);
+  text-align: center;
+}
+
+.violation-header i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+  color: var(--primary-red);
+}
+
+.violation-header h3 {
+  color: var(--white);
+  font-size: 1.4rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.violation-steps {
+  padding: 2rem;
+}
+
+.step {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+}
+
+.step-number {
+  background: var(--primary-red);
+  color: var(--white);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step p {
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin: 0;
+  padding-top: 4px;
+}
+
+/* Report Section */
+.report-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, var(--light-bg) 100%);
+}
+
+.report-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.official-card {
+  background: var(--white);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-md);
+  border: 3px solid var(--primary-navy);
+}
+
+.official-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--primary-red);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.official-badge i {
+  font-size: 1rem;
+}
+
+.official-card h3 {
+  color: var(--primary-navy);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.official-description {
+  color: var(--text-dark);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contact-box {
+  background: var(--light-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.contact-box i {
+  font-size: 1.5rem;
+  color: var(--primary-red);
+  margin-top: 0.25rem;
+}
+
+.contact-box .label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  margin-bottom: 0.25rem;
+}
+
+.contact-box .value {
+  display: block;
+  font-weight: 600;
+  color: var(--primary-navy);
+  font-size: 0.95rem;
+}
+
+.important-note {
+  background: #fff5f5;
+  border-left: 4px solid var(--primary-red);
+  padding: 1.5rem;
+  border-radius: 8px;
+  display: flex;
+  gap: 1rem;
+}
+
+.important-note i {
+  font-size: 1.5rem;
+  color: var(--primary-red);
+  flex-shrink: 0;
+}
+
+.important-note p {
+  margin: 0;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.important-note strong {
+  color: var(--primary-red);
+}
+
+/* Demo Form */
+.form-card {
+  background: var(--white);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--border-light);
+  position: relative;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-header i {
+  font-size: 3rem;
+  color: var(--primary-red);
+  margin-bottom: 1rem;
+}
+
+.form-header h3 {
+  color: var(--primary-navy);
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-disclaimer {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: var(--primary-navy);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-group label i {
+  color: var(--primary-red);
+  font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.875rem;
+  border: 2px solid var(--border-light);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-red);
+  box-shadow: 0 0 0 3px rgba(214, 40, 40, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-actions {
+  margin-top: 1rem;
+}
+
+.form-actions button {
+  width: 100%;
+}
+
+.form-message {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: var(--border-radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  z-index: 10;
+}
+
+.form-message.hidden {
+  display: none;
+}
+
+.message-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.message-content i {
+  font-size: 4rem;
+  color: var(--primary-red);
+  margin-bottom: 1rem;
+}
+
+.message-content h4 {
+  color: var(--primary-navy);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.message-content p {
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.message-contact {
+  background: var(--light-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--primary-red);
+}
+
+.message-contact strong {
+  color: var(--primary-navy);
+}
+
+/* Empowerment Section */
+.empowerment-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, var(--primary-navy) 0%, #152a4a 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.empowerment-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(
+      circle at 30% 50%,
+      rgba(214, 40, 40, 0.1) 0%,
+      transparent 50%
+    );
+  pointer-events: none;
+}
+
+.empowerment-content {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.empowerment-icon {
+  font-size: 5rem;
+  color: var(--primary-red);
+  margin-bottom: 2rem;
+}
+
+.empowerment-icon i {
+  display: inline-block;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.empowerment-content h2 {
+  color: var(--white);
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.empowerment-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  line-height: 1.8;
+}
+
+.empowerment-actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.nepal-pride {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nepal-flag {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.nepal-pride p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 968px) {
+  .rights-hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .rights-hero-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .rights-hero-illustration {
+    order: -1;
+  }
+
+  .hero-shield {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-shield i {
+    font-size: 7rem;
+  }
+
+  .rights-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .violation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-content {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .empowerment-content h2 {
+    font-size: 2rem;
+  }
+
+  .empowerment-actions {
+    flex-direction: column;
+  }
+
+  .empowerment-actions .btn {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .rights-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .rights-hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-shield {
+    width: 120px;
+    height: 120px;
+  }
+
+  .hero-shield i {
+    font-size: 5rem;
+  }
+
+  .nepal-accent {
+    font-size: 2rem;
+  }
+
+  .rights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .right-card {
+    padding: 2rem;
+  }
+
+  .official-card,
+  .form-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .empowerment-icon {
+    font-size: 4rem;
+  }
+
+  .empowerment-text {
+    font-size: 1rem;
+  }
+
+  .nepal-flag {
+    font-size: 3rem;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .rights-hero-text h1 {
+    font-size: 1.75rem;
+  }
+
+  .right-icon {
+    font-size: 2.5rem;
+  }
+
+  .violation-header i {
+    font-size: 2rem;
+  }
+}

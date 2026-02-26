@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learn about cybersecurity, common cyber crimes in Nepal, and safe digital practices"
+    />
+    <title>Cyber Education - CyberSuraksha Nepal 🇳🇵</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="education.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <div class="logo">
+            <i class="fas fa-shield-alt logo-icon"></i>
+            <span class="logo-text">CyberSuraksha Nepal</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="education.html" class="active">Learn</a></li>
+            <li><a href="rights.html">Your Rights</a></li>
+            <li><a href="index.html#help">Get Help</a></li>
+          </ul>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Learn</a></li>
+        <li><a href="rights.html">Your Rights</a></li>
+        <li><a href="index.html#help">Get Help</a></li>
+      </ul>
+    </div>
+
+    <!-- Page Header Section -->
+    <section class="edu-hero edu-hero-large">
+      <div class="container">
+        <div class="edu-hero-content">
+          <div class="edu-hero-text">
+            <h1 class="edu-hero-title">Learn to Stay Safe Online</h1>
+            <p class="edu-hero-subtitle">
+              Cyber awareness is the first step toward a safer digital Nepal.
+            </p>
+          </div>
+          <div class="edu-hero-illustration">
+            <div class="shield-animation">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#d62828;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#a01e1e;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <!-- Shield -->
+                <path
+                  d="M100 20 C100 20 160 35 160 75 C160 115 125 150 100 180 C75 150 40 115 40 75 C40 35 100 20 100 20 Z"
+                  fill="url(#shieldGradient)"
+                  class="shield-path"
+                />
+                <!-- Check mark -->
+                <path
+                  d="M70 95 L90 115 L130 70"
+                  stroke="#fff"
+                  stroke-width="8"
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="check-mark"
+                />
+                <!-- Orbiting dots -->
+                <circle cx="100" cy="75" r="60" fill="none" stroke="#d62828" stroke-width="1" opacity="0.2" />
+                <circle class="orbit-dot orbit-dot-1" r="4" fill="#d62828" />
+                <circle class="orbit-dot orbit-dot-2" r="4" fill="#d62828" />
+                <circle class="orbit-dot orbit-dot-3" r="4" fill="#d62828" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What is Cybersecurity Section -->
+    <section class="what-is-cyber">
+      <div class="container">
+        <div class="cyber-definition-card scroll-reveal">
+          <div class="cyber-icon"><i class="fas fa-lock"></i></div>
+          <h2>What is Cybersecurity?</h2>
+          <p class="cyber-definition">
+            Cybersecurity means protecting your identity, money, and personal
+            information from online threats. It's about staying safe while using
+            the internet, mobile apps, and digital services.
+          </p>
+          <div class="cyber-points">
+            <div class="cyber-point">
+              <span class="point-icon">✓</span>
+              <span>Protect your personal data and privacy</span>
+            </div>
+            <div class="cyber-point">
+              <span class="point-icon">✓</span>
+              <span>Keep your money safe from online fraud</span>
+            </div>
+            <div class="cyber-point">
+              <span class="point-icon">✓</span>
+              <span>Defend against hackers and scammers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Common Cyber Crimes Section (Accordion) -->
+    <section class="cyber-crimes-section cyber-crimes-large">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Common Online Crimes in Nepal</h2>
+          <p>Learn about the most common threats and how to protect yourself</p>
+        </div>
+
+        <div class="accordion-container">
+          <!-- Phishing Scams -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-fish"></i></span>
+              <span class="accordion-title">Phishing Scams</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Fraudulent attempts to obtain sensitive information like
+                  passwords, credit card numbers, or OTPs by pretending to be a
+                  trustworthy entity.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Fake emails from "banks" asking you to verify your account</li>
+                  <li>SMS messages with suspicious links claiming you won a prize</li>
+                  <li>WhatsApp messages pretending to be from officials</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>Never click on suspicious links in emails or SMS</li>
+                  <li>Check the sender's email address carefully</li>
+                  <li>Banks never ask for passwords or OTPs via email/SMS</li>
+                  <li>Look for "https://" and padlock icon in the address bar</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- OTP Fraud -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-mobile-alt"></i></span>
+              <span class="accordion-title">OTP Fraud</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Scammers trick you into sharing your One-Time Password (OTP) to
+                  gain access to your accounts, especially banking and digital
+                  wallets.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Fake customer service calls asking to "verify" your OTP</li>
+                  <li>Messages claiming your account will be blocked unless you share OTP</li>
+                  <li>Fraudsters posing as delivery personnel asking for OTP</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>NEVER share your OTP with anyone -</li> not even "customer service"</li>
+                  <li>OTP is only for your own use to complete transactions</li>
+                  <li>Legitimate companies will never ask for your OTP</li>
+                  <li>If someone asks for OTP, immediately hang up and report</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- SIM Swap Fraud -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-sim-card"></i></span>
+              <span class="accordion-title">SIM Swap Fraud</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Criminals get a new SIM card issued in your name by using stolen
+                  personal information, allowing them to receive your OTPs and
+                  access your accounts.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Scammers collect your personal details from data breaches</li>
+                  <li>They visit telecom offices with fake documents</li>
+                  <li>Get a duplicate SIM issued in your number</li>
+                  <li>Receive your OTPs and access your bank accounts</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>Don't share Citizenship or personal documents online</li>
+                  <li>Set up a SIM PIN on your mobile phone</li>
+                  <li>Immediately contact your telecom if your SIM stops working</li>
+                  <li>Enable biometric authentication on banking apps</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Hacking -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-lock-open"></i></span>
+              <span class="accordion-title">Social Media Account Hacking</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Unauthorized access to your Facebook, Instagram, or other social
+                  media accounts to impersonate you or steal information.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Using weak passwords that are easy to guess</li>
+                  <li>Clicking on "See who viewed your profile" scam links</li>
+                  <li>Using the same password across multiple sites</li>
+                  <li>Logging in from suspicious third-party apps</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>Use strong, unique passwords for each account</li>
+                  <li>Enable two-factor authentication (2FA)</li>
+                  <li>Don't click on suspicious links, even from friends</li>
+                  <li>Review and remove suspicious third-party app access</li>
+                  <li>Log out from public computers</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Online Romance Scams -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-heart-broken"></i></span>
+              <span class="accordion-title">Online Romance Scams</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Scammers create fake profiles on dating sites or social media to
+                  develop relationships and eventually ask for money.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Fake profiles with attractive photos stolen from internet</li>
+                  <li>Quick declarations of love and affection</li>
+                  <li>Stories of emergencies requiring money (medical, travel, etc.)</li>
+                  <li>Promises to visit but always have reasons to delay</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>Be suspicious of people you've never met asking for money</li>
+                  <li>Do a reverse image search of profile pictures</li>
+                  <li>Never send money to someone you haven't met in person</li>
+                  <li>Be wary of people who avoid video calls</li>
+                  <li>Trust your instincts - if it feels wrong, it probably is</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fake Government Websites -->
+          <div class="accordion-item scroll-reveal">
+            <button class="accordion-header" onclick="toggleAccordion(this)">
+              <span class="accordion-icon"><i class="fas fa-landmark"></i></span>
+              <span class="accordion-title">Fake Government Websites</span>
+              <span class="accordion-arrow">▼</span>
+            </button>
+            <div class="accordion-content">
+              <div class="crime-info">
+                <h4>What it is:</h4>
+                <p>
+                  Fraudulent websites that mimic official government portals to
+                  steal personal information and money during online services.
+                </p>
+                <h4>How it happens:</h4>
+                <ul>
+                  <li>Fake sites for passport, citizenship, or license applications</li>
+                  <li>URLs that look similar to official sites but slightly different</li>
+                  <li>Charging extra fees for "fast processing"</li>
+                  <li>Collecting sensitive documents and personal data</li>
+                </ul>
+                <h4>How to prevent it:</h4>
+                <ul class="prevention-list">
+                  <li>Always verify official government website URLs (usually .gov.np)</li>
+                  <li>Bookmark official sites and use them directly</li>
+                  <li>Check for official seals and security certificates</li>
+                  <li>Be suspicious of sites asking for unusual payments</li>
+                  <li>Contact the official department if in doubt</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safe Digital Practices Section -->
+    <section class="safe-practices-section safe-practices-large">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Smart Digital Habits</h2>
+          <p>Simple practices to keep yourself safe online every day</p>
+        </div>
+
+        <div class="practices-grid">
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-key"></i></div>
+            <h3>Use Strong Passwords</h3>
+            <p>
+              Create unique passwords with a mix of letters, numbers, and
+              symbols. Avoid using birthdays or common words. Use a password
+              manager to keep track.
+            </p>
+          </div>
+
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Enable Two-Factor Authentication</h3>
+            <p>
+              Add an extra layer of security to your accounts. Even if someone
+              gets your password, they can't access your account without the
+              second verification.
+            </p>
+          </div>
+
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-wifi"></i></div>
+            <h3>Avoid Public WiFi for Banking</h3>
+            <p>
+              Public WiFi networks are not secure. Avoid accessing banking apps,
+              making payments, or sharing sensitive information while on public
+              WiFi.
+            </p>
+          </div>
+
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-sync-alt"></i></div>
+            <h3>Keep Apps Updated</h3>
+            <p>
+              Regular updates fix security vulnerabilities. Enable automatic
+              updates for your operating system, apps, and antivirus software.
+            </p>
+          </div>
+
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-search"></i></div>
+            <h3>Verify Suspicious Links</h3>
+            <p>
+              Before clicking any link, hover over it to see the actual URL.
+              Don't click on shortened links from unknown sources. When in doubt,
+              don't click.
+            </p>
+          </div>
+
+          <div class="practice-card scroll-reveal">
+            <div class="practice-icon"><i class="fas fa-file-alt"></i></div>
+            <h3>Protect Personal Documents</h3>
+            <p>
+              Never share photos of your citizenship, passport, or official
+              documents on social media. Store digital copies securely with
+              password protection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cyber Safety Quiz Section -->
+    <section class="quiz-section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Test Your Cyber Awareness</h2>
+          <p>Take this quick quiz to see how cyber-smart you are!</p>
+        </div>
+
+        <div class="quiz-container">
+          <div class="quiz-card scroll-reveal" id="quizCard">
+            <div class="quiz-question" id="quizQuestion">
+              <div class="question-number" id="questionNumber">Question 1 of 5</div>
+              <h3 id="questionText">Loading question...</h3>
+              <div class="quiz-options" id="quizOptions">
+                <!-- Options will be dynamically inserted here -->
+              </div>
+            </div>
+          </div>
+
+          <div class="quiz-navigation">
+            <button class="btn btn-secondary" id="prevBtn" disabled></button>
+              Previous
+            </button>
+            <button class="btn btn-primary" id="nextBtn" disabled>
+              Next Question
+            </button>
+          </div>
+
+          <div class="quiz-result hidden" id="quizResult">
+            <div class="result-icon" id="resultIcon"><i class="fas fa-trophy"></i></div>
+            <h2 id="resultTitle">Quiz Complete!</h2>
+            <div class="score-display">
+              <span class="score-text">Your Score:</span>
+              <span class="score-number" id="scoreNumber">0/5</span>
+            </div>
+            <p class="result-message" id="resultMessage"></p>
+            <div class="result-badge" id="resultBadge"></div>
+            <button class="btn btn-primary" id="retakeBtn">
+              Retake Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card scroll-reveal">
+          <div class="cta-content">
+            <h2>Stay Informed. Stay Protected.</h2>
+            <p>
+              Understanding your digital rights is essential for staying safe
+              online. Learn what protections you have under Nepali law.
+            </p>
+            <a href="rights.html" class="btn btn-primary btn-large">
+              Know Your Digital Rights →
+            </a>
+          </div>
+          <div class="cta-illustration">
+            <div class="cta-icon"><i class="fas fa-flag"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3><i class="fas fa-shield-alt"></i> CyberSuraksha Nepal</h3>
+            <p>
+              Empowering Nepali citizens with knowledge and tools to stay safe
+              in the digital world.
+            </p>
+            <div class="nepal-flag">🇳🇵</div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="education.html">Cyber Education</a></li>
+              <li><a href="rights.html">Digital Rights</a></li>
+              <li><a href="index.html#help">Get Help</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#cyber-crimes">Common Threats</a></li>
+              <li><a href="#safe-practices">Safety Tips</a></li>
+              <li><a href="#quiz">Awareness Quiz</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Emergency</h4>
+            <p>
+              Report cybercrime:<br />
+              <strong>Nepal Police: 1098</strong>
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>Made for Secure Digital Nepal Awareness Campaign</p>
+          <p>Building a safer digital future for all Nepali citizens 🇳🇵</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
