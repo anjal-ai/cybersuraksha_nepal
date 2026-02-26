@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cyber Safety Tips & Smart Tools - Practical tools every Nepali internet user should know"
+    />
+    <title>Safety Tips & Tools - CyberSuraksha Nepal 🇳🇵</title>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="tips.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <div class="logo">
+            <i class="fas fa-shield-alt logo-icon"></i>
+            <span class="logo-text">CyberSuraksha Nepal</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="education.html">Learn</a></li>
+            <li><a href="rights.html">Your Rights</a></li>
+            <li><a href="tips.html" class="active">Tips &amp; Tools</a></li>
+            <li><a href="index.html#help">Get Help</a></li>
+          </ul>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Learn</a></li>
+        <li><a href="rights.html">Your Rights</a></li>
+        <li><a href="tips.html">Tips &amp; Tools</a></li>
+        <li><a href="index.html#help">Get Help</a></li>
+      </ul>
+    </div>
+
+    <!-- ===================================================
+         HERO SECTION
+    ==================================================== -->
+    <section class="tips-hero" id="home">
+      <div class="container">
+        <div class="tips-hero-content">
+          <div class="tips-hero-text">
+            <div class="tips-hero-badge">
+              <i class="fas fa-tools"></i> Practical Tools
+            </div>
+            <h1 class="tips-hero-title">
+              Cyber Safety Tips<br />&amp; Smart Tools
+            </h1>
+            <p class="tips-hero-subtitle">
+              Practical tools every Nepali internet user should know. Stay one
+              step ahead of cybercriminals with these easy-to-use interactive
+              resources.
+            </p>
+            <div class="tips-hero-pills">
+              <a href="#safety-tips" class="pill-link">
+                <i class="fas fa-lightbulb"></i> Safety Tips
+              </a>
+              <a href="#link-scanner" class="pill-link">
+                <i class="fas fa-virus-slash"></i> Link Scanner
+              </a>
+              <a href="#password-checker" class="pill-link">
+                <i class="fas fa-key"></i> Password Checker
+              </a>
+              <a href="#phishing-quiz" class="pill-link">
+                <i class="fas fa-fish"></i> Phishing Quiz
+              </a>
+            </div>
+          </div>
+
+          <div class="tips-hero-illustration">
+            <div class="hero-tools-graphic">
+              <div class="orbit-ring">
+                <div class="orbit-icon orbit-icon-1">
+                  <i class="fas fa-lock"></i>
+                </div>
+                <div class="orbit-icon orbit-icon-2">
+                  <i class="fas fa-shield-virus"></i>
+                </div>
+                <div class="orbit-icon orbit-icon-3">
+                  <i class="fas fa-key"></i>
+                </div>
+                <div class="orbit-icon orbit-icon-4">
+                  <i class="fas fa-user-shield"></i>
+                </div>
+              </div>
+              <div class="center-shield">
+                <i class="fas fa-shield-alt"></i>
+                <span class="flag-emoji">🇳🇵</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg
+          viewBox="0 0 1440 80"
+          preserveAspectRatio="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z"
+            fill="#f5f5f5"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 1 — SAFETY TIP CARDS
+    ==================================================== -->
+    <section class="safety-tips-section" id="safety-tips">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-tag">
+            <i class="fas fa-lightbulb"></i> Smart Safety
+          </div>
+          <h2 class="section-title">6 Essential Cyber Safety Tips</h2>
+          <p class="section-subtitle">
+            Six habits that make a real difference for your online safety.
+          </p>
+        </div>
+
+        <div class="tips-grid">
+          <!-- Card 1 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #0a192f">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap"><i class="fas fa-key"></i></div>
+                <div class="tip-card-num">01</div>
+                <h3>Use Strong Passwords</h3>
+                <p>
+                  Your first line of defence against every hacker on the
+                  internet.
+                </p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon"><i class="fas fa-key"></i></div>
+                  <h3>Use Strong Passwords</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Mix uppercase,
+                    lowercase, numbers &amp; symbols
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Minimum 12 characters
+                    long
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Avoid birthdates or
+                    phone numbers
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Never reuse passwords
+                    across sites
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Use a password manager
+                    (e.g. Bitwarden)
+                  </li>
+                </ul>
+                <div class="tip-compare">
+                  <span class="compare-bad"
+                    ><i class="fas fa-times"></i> ram123</span
+                  >
+                  <i class="fas fa-arrow-right compare-arrow"></i>
+                  <span class="compare-good"
+                    ><i class="fas fa-check"></i> R@m#2024!Np$</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #d62828">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap">
+                  <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="tip-card-num">02</div>
+                <h3>Enable 2FA</h3>
+                <p>
+                  Two-Factor Authentication adds an extra lock to all your
+                  accounts.
+                </p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                  <h3>Enable 2FA</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Enable on Facebook,
+                    Gmail &amp; banking apps
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Use an Authenticator app
+                    (Google / Authy)
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Enable on eSewa, Khalti
+                    &amp; IME Pay
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Even if password is
+                    stolen, 2FA saves you
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Don't rely on SMS alone
+                    — app 2FA is safer
+                  </li>
+                </ul>
+                <div class="tip-app-badges">
+                  <span class="app-badge"><i class="fab fa-facebook"></i></span>
+                  <span class="app-badge"><i class="fab fa-google"></i></span>
+                  <span class="app-badge"
+                    ><i class="fas fa-university"></i
+                  ></span>
+                  <span class="app-badge"><i class="fas fa-wallet"></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #1a5276">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap"><i class="fas fa-search"></i></div>
+                <div class="tip-card-num">03</div>
+                <h3>Verify Before You Click</h3>
+                <p>
+                  Fake links are the #1 tool hackers use to steal your accounts.
+                </p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon"><i class="fas fa-search"></i></div>
+                  <h3>Verify Before You Click</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Always check the full
+                    domain name
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Look for HTTPS / padlock
+                    in the address bar
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Beware of typos:
+                    "facebok.com"
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Don't click links in
+                    random SMS / Viber messages
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Hover over links to
+                    preview the real URL
+                  </li>
+                </ul>
+                <div class="tip-url-compare">
+                  <div class="url-bad">
+                    facebok.com/login <i class="fas fa-skull-crossbones"></i>
+                  </div>
+                  <div class="url-good">
+                    facebook.com/login <i class="fas fa-check-circle"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #7b241c">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap"><i class="fas fa-wifi"></i></div>
+                <div class="tip-card-num">04</div>
+                <h3>Avoid Public WiFi for Banking</h3>
+                <p>Open networks let criminals intercept your data silently.</p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon"><i class="fas fa-wifi"></i></div>
+                  <h3>Avoid Public WiFi for Banking</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Never do banking on café
+                    or airport WiFi
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Avoid eSewa / Khalti on
+                    public networks
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Use mobile data for
+                    financial transactions
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> If needed, use a
+                    reputable VPN
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Turn off auto-connect to
+                    open networks
+                  </li>
+                </ul>
+                <div class="tip-risk-indicator">
+                  <span class="risk-label-text">Risk Level:</span>
+                  <div class="risk-dots">
+                    <span class="rdot filled"></span>
+                    <span class="rdot filled"></span>
+                    <span class="rdot filled"></span>
+                    <span class="rdot filled"></span>
+                    <span class="rdot"></span>
+                  </div>
+                  <span class="risk-level-text">HIGH</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #1e8449">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap"><i class="fas fa-sync-alt"></i></div>
+                <div class="tip-card-num">05</div>
+                <h3>Update Apps Regularly</h3>
+                <p>
+                  Old app versions carry security holes hackers actively
+                  exploit.
+                </p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon">
+                    <i class="fas fa-sync-alt"></i>
+                  </div>
+                  <h3>Update Apps Regularly</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Enable auto-updates on
+                    your phone
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Keep your OS (Android /
+                    iOS) up to date
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Update banking &amp;
+                    payment apps immediately
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Don't delay or ignore
+                    security patches
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Delete apps you no
+                    longer use
+                  </li>
+                </ul>
+                <div class="tip-version-compare">
+                  <span class="version-old"
+                    >v1.0 <i class="fas fa-bug"></i> Vulnerable</span
+                  >
+                  <i class="fas fa-long-arrow-alt-right"></i>
+                  <span class="version-new"
+                    >v2.1 <i class="fas fa-shield-alt"></i> Secure</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="tip-card scroll-reveal" style="--card-accent: #6c3483">
+            <div class="tip-card-inner">
+              <div class="tip-card-front">
+                <div class="tip-icon-wrap">
+                  <i class="fas fa-comment-slash"></i>
+                </div>
+                <div class="tip-card-num">06</div>
+                <h3>Never Share OTP</h3>
+                <p>
+                  Your OTP is your digital signature — guard it with your life.
+                </p>
+              </div>
+              <div class="tip-card-back">
+                <div class="tip-back-header">
+                  <div class="tip-back-icon">
+                    <i class="fas fa-comment-slash"></i>
+                  </div>
+                  <h3>Never Share OTP</h3>
+                </div>
+                <ul class="tip-detail-list">
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> No bank or company EVER
+                    asks for your OTP
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Don't share via call,
+                    SMS, Viber or Facebook
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> OTP is only for YOU to
+                    enter personally
+                  </li>
+                  <li class="bad">
+                    <i class="fas fa-times-circle"></i> Scammers pose as bank or
+                    telecom staff
+                  </li>
+                  <li class="good">
+                    <i class="fas fa-check-circle"></i> Report immediately if
+                    your OTP was shared
+                  </li>
+                </ul>
+                <div class="tip-otp-warning">
+                  <i class="fas fa-exclamation-triangle"></i>
+                  <span
+                    >Sharing OTP = handing your bank keys to a stranger</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         TOOLS INTRO BANNER
+    ==================================================== -->
+    <div class="tools-divider-banner">
+      <div class="container">
+        <div class="tools-divider-content scroll-reveal">
+          <div class="tools-divider-icon"><i class="fas fa-tools"></i></div>
+          <div class="tools-divider-text">
+            <h2>Interactive Mini Tools</h2>
+            <p>
+              Try our educational cybersecurity tools built for Nepali internet
+              users. All tools run entirely in your browser — nothing is sent to
+              a server.
+            </p>
+          </div>
+          <div class="tools-count-badge">3 Tools Available</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================
+         TOOL 1 — SUSPICIOUS LINK SCANNER
+    ==================================================== -->
+    <section class="tool-section bg-light-alt" id="link-scanner">
+      <div class="container">
+        <div class="tool-card scroll-reveal">
+          <div class="tool-card-header scanner-header">
+            <div class="tool-num-pill">Tool 01</div>
+            <div class="tool-header-body">
+              <div class="tool-header-icon scanner-color">
+                <i class="fas fa-virus-slash"></i>
+              </div>
+              <div>
+                <h2>Suspicious Link Scanner</h2>
+                <p class="tool-tagline">
+                  Paste any URL and get an instant risk assessment
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-card-body">
+            <div class="scanner-input-row">
+              <div class="scanner-input-wrapper">
+                <i class="fas fa-link scanner-prefix-icon"></i>
+                <input
+                  type="text"
+                  id="linkInput"
+                  class="scanner-text-input"
+                  placeholder="e.g. free-prize-win.com/claim-now"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <button
+                  class="scanner-clear-btn"
+                  id="scannerClearBtn"
+                  title="Clear input"
+                >
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <button class="tool-action-btn scanner-btn" id="scanBtn">
+                <i class="fas fa-search"></i> Scan Now
+              </button>
+            </div>
+
+            <!-- Scanning animation -->
+            <div class="scan-animation-wrap hidden" id="scanningAnim">
+              <div class="scan-beam"></div>
+              <p>
+                <i class="fas fa-spinner fa-spin"></i> Analysing link
+                patterns&hellip;
+              </p>
+            </div>
+
+            <!-- Result -->
+            <div class="scan-result-box hidden" id="scanResultBox">
+              <div class="scan-result-left" id="scanResultIcon"></div>
+              <div class="scan-result-right">
+                <h3 id="scanResultTitle"></h3>
+                <p id="scanResultMsg"></p>
+                <div class="scan-flags" id="scanFlags"></div>
+              </div>
+            </div>
+
+            <!-- Quick-try examples -->
+            <div class="scanner-examples-row">
+              <span class="examples-row-label"
+                ><i class="fas fa-flask"></i> Try these examples:</span
+              >
+              <button
+                class="eg-chip eg-danger"
+                data-url="free-bonus-win.com/claim"
+              >
+                free-bonus-win.com
+              </button>
+              <button class="eg-chip eg-danger" data-url="otp-verify-login.xyz">
+                otp-verify-login.xyz
+              </button>
+              <button
+                class="eg-chip eg-danger"
+                data-url="get-free-recharge-now.top/np"
+              >
+                free-recharge-now.top
+              </button>
+              <button class="eg-chip eg-safe" data-url="https://nepal.gov.np">
+                nepal.gov.np
+              </button>
+              <button class="eg-chip eg-safe" data-url="https://nrb.org.np">
+                nrb.org.np
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-disclaimer">
+            <i class="fas fa-info-circle"></i>
+            <div>
+              <strong>Educational Disclaimer:</strong> This is a simulated
+              educational scanner. It does <em>not</em> perform real malware
+              detection or connect to any threat database. For real scanning use
+              <a
+                href="https://www.virustotal.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >VirusTotal.com</a
+              >.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         TOOL 2 — PASSWORD STRENGTH CHECKER
+    ==================================================== -->
+    <section class="tool-section bg-white" id="password-checker">
+      <div class="container">
+        <div class="tool-card scroll-reveal">
+          <div class="tool-card-header password-header">
+            <div class="tool-num-pill">Tool 02</div>
+            <div class="tool-header-body">
+              <div class="tool-header-icon password-color">
+                <i class="fas fa-key"></i>
+              </div>
+              <div>
+                <h2>Password Strength Checker</h2>
+                <p class="tool-tagline">
+                  Find out if your password can survive a cyber attack
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-card-body">
+            <div class="pw-input-wrapper">
+              <i class="fas fa-lock pw-prefix-icon"></i>
+              <input
+                type="password"
+                id="passwordInput"
+                class="pw-text-input"
+                placeholder="Type a password to analyse its strength&hellip;"
+                autocomplete="new-password"
+              />
+              <button
+                class="pw-eye-btn"
+                id="pwEyeBtn"
+                title="Show / hide password"
+              >
+                <i class="fas fa-eye" id="pwEyeIcon"></i>
+              </button>
+            </div>
+
+            <div class="strength-meter">
+              <div class="strength-track">
+                <div class="strength-fill" id="strengthFill"></div>
+              </div>
+              <span class="strength-label-text" id="strengthLabel"
+                >Enter a password above</span
+              >
+            </div>
+
+            <div class="criteria-grid" id="criteriaGrid">
+              <div class="crit-item" id="crit-length">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>At least 12 characters</span>
+              </div>
+              <div class="crit-item" id="crit-upper">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>Uppercase letter (A–Z)</span>
+              </div>
+              <div class="crit-item" id="crit-lower">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>Lowercase letter (a–z)</span>
+              </div>
+              <div class="crit-item" id="crit-number">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>Number (0–9)</span>
+              </div>
+              <div class="crit-item" id="crit-symbol">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>Special character (!@#$%…)</span>
+              </div>
+              <div class="crit-item" id="crit-nocommon">
+                <i class="fas fa-circle crit-dot"></i>
+                <span>Not a commonly used password</span>
+              </div>
+            </div>
+
+            <div class="pw-feedback-box" id="pwFeedbackBox">
+              <i class="fas fa-robot"></i>
+              <p id="pwFeedbackText">
+                Your password analysis will appear here as you type.
+              </p>
+            </div>
+          </div>
+
+          <div class="tool-disclaimer">
+            <i class="fas fa-info-circle"></i>
+            <div>
+              <strong>Privacy Note:</strong> Your password is
+              <em>never</em> sent anywhere. All analysis happens entirely in
+              your browser using JavaScript.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         TOOL 3 — SPOT THE PHISHING QUIZ
+    ==================================================== -->
+    <section class="tool-section bg-light-alt" id="phishing-quiz">
+      <div class="container">
+        <div class="tool-card scroll-reveal">
+          <div class="tool-card-header phishing-header">
+            <div class="tool-num-pill">Tool 03</div>
+            <div class="tool-header-body">
+              <div class="tool-header-icon phishing-color">
+                <i class="fas fa-fish"></i>
+              </div>
+              <div>
+                <h2>Spot the Phishing Attempt</h2>
+                <p class="tool-tagline">
+                  Can you tell which message is a scam? Test your instincts!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-card-body">
+            <!-- Quiz active state -->
+            <div id="phishingQuizWrap">
+              <div class="phishing-meta-row">
+                <span class="phishing-round-label" id="phishRoundLabel"
+                  >Round 1 of 4</span
+                >
+                <div class="phishing-prog-track">
+                  <div
+                    class="phishing-prog-fill"
+                    id="phishProgFill"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="phishing-scenario" id="phishingScenario">
+                <p class="scenario-message" id="phishingMessage">Loading scenario…</p>
+              </div>
+              <div class="phishing-btn-row">
+                <button type="button" class="phish-choice-btn phish-safe-btn" id="phishSafeBtn">
+                  <i class="fas fa-check-circle"></i> Legitimate
+                </button>
+                <button type="button" class="phish-choice-btn phish-scam-btn" id="phishScamBtn">
+                  <i class="fas fa-exclamation-triangle"></i> Scam
+                </button>
+              </div>
+              <div class="phishing-answer-reveal hidden" id="phishingAnswerReveal">
+                <div class="answer-header">
+                  <i class="fas fa-info-circle"></i>
+                  <h4 id="phishingAnswerTitle">Correct!</h4>
+                </div>
+                <p class="answer-explanation" id="phishingAnswerExplanation"></p>
+              </div>
+              <div class="phishing-result-wrap hidden" id="phishingResultWrap">
+                <div class="phishing-result-icon" id="phishingResultIcon"></div>
+                <h3 id="phishingResultTitle">Quiz Complete!</h3>
+                <p id="phishingResultMessage"></p>
+                <div class="phish-score-display">
+                  <span id="phishScoreNum">0</span>
+                  <span class="phish-score-denom">/4</span>
+                </div>
+                <button type="button" class="btn btn-primary" id="phishRetakeBtn">Play Again</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-disclaimer">
+            <i class="fas fa-info-circle"></i>
+            <div>
+              <strong>Educational:</strong> This quiz helps you recognise common phishing patterns. In real life, when in doubt, don’t click.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3><i class="fas fa-shield-alt"></i> CyberSuraksha Nepal</h3>
+            <p>
+              Empowering Nepali citizens with knowledge and tools to stay safe
+              in the digital world.
+            </p>
+            <div class="nepal-flag">🇳🇵</div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="education.html">Learn</a></li>
+              <li><a href="rights.html">Your Rights</a></li>
+              <li><a href="tips.html">Tips &amp; Tools</a></li>
+              <li><a href="index.html#help">Get Help</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Emergency</h4>
+            <p>
+              Report cybercrime: <strong>Nepal Police: 1098</strong>
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>Made for Secure Digital Nepal Awareness Campaign</p>
+          <p>Building a safer digital future for all Nepali citizens 🇳🇵</p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="tips.js"></script>
+  </body>
+</html>

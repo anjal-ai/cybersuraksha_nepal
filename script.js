@@ -110,8 +110,12 @@ function updateProgress() {
 
   const messageElement = progressText.querySelector(".progress-message");
   if (messageElement) {
-    messageElement.textContent =
-      progressMessages[percentage] || progressMessages[0];
+    const keys = Object.keys(progressMessages)
+      .map(Number)
+      .filter((k) => k <= percentage)
+      .sort((a, b) => b - a);
+    const messageKey = keys[0] ?? 0;
+    messageElement.textContent = progressMessages[messageKey];
   }
 
   if (percentage === 100) {
@@ -279,7 +283,7 @@ document.addEventListener("keydown", (e) => {
     mobileMenu.classList.contains("active")
   ) {
     mobileMenu.classList.remove("active");
-    mobileMenuBtn.classList.remove("active");
+    if (mobileMenuBtn) mobileMenuBtn.classList.remove("active");
   }
 
   if (e.key === "Home" && e.ctrlKey) {

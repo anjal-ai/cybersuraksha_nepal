@@ -658,7 +658,15 @@ p {
 .rights-content h2 {
   text-align: center;
   color: var(--primary-navy);
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
+}
+
+.rights-content .rights-intro-text {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+  font-size: 1.05rem;
+  color: var(--text-gray);
 }
 
 .rights-grid {
